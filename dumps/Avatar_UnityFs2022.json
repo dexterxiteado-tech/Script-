@@ -1,14 +1,17 @@
 {
-    "m_Name": "Dexter Modz",
+    "m_Name": "VFX_Metamorphosis_Z_007",
     "m_Shader": {
         "m_FileID": 1,
-        "m_PathID": -7709220198674806991
+        "m_PathID": -1596360303464866160
     },
-    "m_ValidKeywords": [],
-    "m_InvalidKeywords": [
-        "_EMISSION"
+    "m_ValidKeywords": [
+        "DISABLEDISTORT"
     ],
-    "m_LightmapFlags": 1,
+    "m_InvalidKeywords": [
+        "_CUTOFF_ON",
+        "_TINTCOLOR_ON"
+    ],
+    "m_LightmapFlags": 4,
     "m_EnableInstancingVariants": false,
     "m_DoubleSidedGI": false,
     "m_CustomRenderQueue": -1,
@@ -17,7 +20,41 @@
     "m_SavedProperties": {
         "m_TexEnvs": [
             [
+                "_DistortTexRG",
+                {
+                    "m_Texture": {
+                        "m_FileID": 0,
+                        "m_PathID": 0
+                    },
+                    "m_Scale": {
+                        "x": 1.0,
+                        "y": 1.0
+                    },
+                    "m_Offset": {
+                        "x": 0.0,
+                        "y": 0.0
+                    }
+                }
+            ],
+            [
                 "_MainTex",
+                {
+                    "m_Texture": {
+                        "m_FileID": 2,
+                        "m_PathID": -5791077525155023496
+                    },
+                    "m_Scale": {
+                        "x": 1.0,
+                        "y": 1.0
+                    },
+                    "m_Offset": {
+                        "x": 0.0,
+                        "y": 0.0
+                    }
+                }
+            ],
+            [
+                "_Mask",
                 {
                     "m_Texture": {
                         "m_FileID": 0,
@@ -37,26 +74,134 @@
         "m_Ints": [],
         "m_Floats": [
             [
-                "_AlphaMask",
+                "_AnimMode",
                 0.0
             ],
             [
-                "_Ambientlight",
+                "_BYPASS_DISTEX",
+                0.0
+            ],
+            [
+                "_BYPASS_MASKTEX",
+                0.0
+            ],
+            [
+                "_BlendDst",
+                1.0
+            ],
+            [
+                "_BlendMode",
+                0.0
+            ],
+            [
+                "_BlendSrc",
+                5.0
+            ],
+            [
+                "_ColorMask2",
+                15.0
+            ],
+            [
+                "_Cull",
+                0.0
+            ],
+            [
+                "_CutOff",
+                0.5
+            ],
+            [
+                "_DestAlpha",
+                1.0
+            ],
+            [
+                "_EmissiveR",
+                0.0
+            ],
+            [
+                "_FadeFactor",
+                1.0
+            ],
+            [
+                "_InvFade",
+                1.0
+            ],
+            [
+                "_MaskChannel",
+                0.0
+            ],
+            [
+                "_MyCullMode",
+                2.0
+            ],
+            [
+                "_MyOffsetX",
+                -1.0
+            ],
+            [
+                "_MyZTest",
                 4.0
             ],
             [
-                "_StretchRatio",
+                "_MyZWrite",
+                0.0
+            ],
+            [
+                "_NULL_AnimFold",
+                1.0
+            ],
+            [
+                "_NULL_ColorFold",
+                1.0
+            ],
+            [
+                "_NULL_DistortFold",
+                1.0
+            ],
+            [
+                "_NULL_MainFold",
+                1.0
+            ],
+            [
+                "_NULL_MaskFold",
+                1.0
+            ],
+            [
+                "_NULL_OptionFold",
+                0.0
+            ],
+            [
+                "_NULL_ShaderID",
+                3.0
+            ],
+            [
+                "_RGBAlpha",
+                1.0
+            ],
+            [
+                "_SourceAlpha",
+                5.0
+            ],
+            [
+                "_ZTest",
+                4.0
+            ],
+            [
+                "_ZTestMode",
+                4.0
+            ],
+            [
+                "_ZWrite2",
                 0.0
             ]
         ],
         "m_Colors": [
             [
-                "_CharaSpectatorColor",
+                "_Color",
                 {
-                    "r": 0.0,
-                    "g": 0.0,
+                    "r": 1.0,
+                    "g": 1.0,
                     "b": 0.0,
-                    "a": 0.0
+                    "a": 1.0
                 }
             ]
         ]
