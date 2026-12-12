@@ -314,6 +314,15 @@
       "device_locked": true,
       "created": "2026-12-11T21:10:21.289312",
       "expiration": "1"
+    },
+    "DEX_99A383": {
+      "password": "6cc07c15b282a673bc275ac8e5851e79861ace39d606fa0b7957f29886b155cf",
+      "role": "user",
+      "device_id": "",
+      "device_locked": false,
+      "created": "2026-12-12T03:27:27.359130",
+      "expira_en": "2026-12-12T04:27:27.359130",
+      "temporal": true
     }
   }
 }
